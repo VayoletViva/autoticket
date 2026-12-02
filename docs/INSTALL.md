@@ -665,6 +665,8 @@ autoticket install-autostart
 
 ### Linux (сервер)
 
+> Полная пошаговая настройка VPS (аренда, SSH, swap, сессия Telegram через туннель, замер): [VPS.md](VPS.md).
+
 Команда создаёт пользовательскую службу systemd `~/.config/systemd/user/autoticket.service` и выполняет:
 
 ```bash
